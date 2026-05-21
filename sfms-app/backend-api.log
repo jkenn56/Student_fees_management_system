@@ -1,0 +1,6 @@
+
+> sfms-backend@1.0.0 start
+> node src/server.js
+
+MySQL connected
+Server listening on http://localhost:5000
